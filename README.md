@@ -50,10 +50,8 @@ a= np.array(eval(input()))
 QR_Decomposition(a)
 
 ## Output
-```
-<img width="1195" height="607" alt="Screenshot 2026-12-04 091508" src="https://github.com/user-attachments/assets/62d72178-ca43-4fed-894e-cd3bb34ec455" />
 
-```
+<img width="1195" height="607" alt="Screenshot 2026-12-04 091508" src="https://github.com/user-attachments/assets/62d72178-ca43-4fed-894e-cd3bb34ec455" />
 
 ## Result
 Thus the QR decomposition algorithm using the Gram-Schmidt process is written and verified the result.
