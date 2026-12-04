@@ -26,7 +26,6 @@ To implement QR decomposition algorithm using the Gram-Schmidt method.
 Program to QR decomposition using the Gram-Schmidt method
 Developed by: Aafreen Jerome
 RegisterNumber: 26007104
-'''
 import os
 os.environ["OPENBLAS_NUM_THREADS"]="1"
 import numpy as np
@@ -48,7 +47,7 @@ def QR_Decomposition(A):
   print("The Q Matrix is\n",Q)  
   print("The R Matrix is\n",R)
 a= np.array(eval(input()))
-QR_Decomposition(a)```
+QR_Decomposition(a)
 
 ## Output
 ```
